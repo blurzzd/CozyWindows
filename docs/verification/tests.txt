@@ -1,0 +1,53 @@
+PASS front window occludes the rear roof
+PASS nearest roof intercepts a crossing flake
+PASS visible part of second window catches flakes
+PASS slow drag carries snow
+PASS fast drag releases clumps
+PASS clump bounces on lower window
+PASS Alt sweep collects real snow
+PASS snowball rests on taskbar
+PASS stack 2 and yeti trigger
+PASS stack 3 and yeti trigger
+PASS rope descent, approach and roar
+PASS three hits send the yeti home
+PASS rope exit completes
+PASS Santa gift lands
+PASS click opens gift
+PASS plough clears both lanes
+PASS burial rescue completes
+PASS ice thaws
+PASS weather Snow
+PASS weather Heavy snow
+PASS weather Rain
+PASS weather Storm
+PASS weather Leaves
+PASS weather Petals
+PASS weather Fireflies
+PASS weather Meteors
+PASS weather Mist
+PASS weather Cloud
+PASS weather Clear
+PASS forecast code mapping
+PASS settings round trip with Unicode
+PASS decorate temporary folder
+PASS restore preexisting metadata byte for byte
+PASS restore bare folder
+PASS reapply theme
+PASS do not overwrite user changes
+PASS panel 1
+PASS panel 2
+PASS panel 3
+PASS panel 4
+PASS panel 5
+PASS panel 6
+PASS native window renders navigation targets
+PASS accessible children match panel controls
+PASS keyboard opens Winter Toys
+PASS native toy dispatch
+PASS reset releases active tools
+PASS settings controls present
+PASS weather controls present
+PASS idle snow day starts
+PASS input after idle starts the rescue
+PASS pause releases the desktop
+52 checks passed
